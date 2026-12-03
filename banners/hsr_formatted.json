@@ -3397,6 +3397,61 @@
         "time": "2026-12-22 15:00:00+01:00",
         "is_server_time": true
       }
+    },
+    {
+      "name": "Coalesced Truths",
+      "banner_type": 12,
+      "uprate_5": [
+        {
+          "id": 23015,
+          "name": "Brighter Than the Sun",
+          "rarity": 5,
+          "item_type": "weapon"
+        },
+        {
+          "id": 23010,
+          "name": "Before Dawn",
+          "rarity": 5,
+          "item_type": "weapon"
+        },
+        {
+          "id": 23024,
+          "name": "Along the Passing Shore",
+          "rarity": 5,
+          "item_type": "weapon"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 21047,
+          "name": "Shadowed by Night",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 21020,
+          "name": "Geniuses' Repose",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 21016,
+          "name": "Trend of the Universal Market",
+          "rarity": 4,
+          "item_type": "weapon"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-02 12:00:00+01:00",
+        "is_server_time": true
+      },
+      "end_time": {
+        "time": "2026-12-22 15:00:00+01:00",
+        "is_server_time": true
+      },
+      "names": [
+        "Coalesced Truths"
+      ]
     }
   ],
   "11": [
@@ -7030,6 +7085,61 @@
         "time": "2026-12-22 15:00:00+01:00",
         "is_server_time": true
       }
+    },
+    {
+      "name": "Indelible Coterie",
+      "banner_type": 11,
+      "uprate_5": [
+        {
+          "id": 1204,
+          "name": "Jing Yuan",
+          "rarity": 5,
+          "item_type": "character"
+        },
+        {
+          "id": 1213,
+          "name": "Dan Heng • Imbibitor Lunae",
+          "rarity": 5,
+          "item_type": "character"
+        },
+        {
+          "id": 1308,
+          "name": "Acheron",
+          "rarity": 5,
+          "item_type": "character"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 1110,
+          "name": "Lynx",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 1207,
+          "name": "Yukong",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 1009,
+          "name": "Asta",
+          "rarity": 4,
+          "item_type": "character"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-02 12:00:00+01:00",
+        "is_server_time": true
+      },
+      "end_time": {
+        "time": "2026-12-22 15:00:00+01:00",
+        "is_server_time": true
+      },
+      "names": [
+        "Indelible Coterie"
+      ]
     }
   ],
   "21": [
