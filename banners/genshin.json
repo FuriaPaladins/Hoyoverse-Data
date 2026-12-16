@@ -1022,6 +1022,34 @@
       "gacha_id": "bb58564131a42b9736d3e2910325003f972784d8",
       "gacha_type": 500,
       "op_gacha_type": 500
+    },
+    {
+      "begin_time": "2026-12-16 07:00:00",
+      "end_time": "2028-01-26 15:59:59",
+      "gacha_id": "3bb70b953f76aec09f28ff5b5c403005fb0e15e5",
+      "gacha_type": 200,
+      "op_gacha_type": 200
+    },
+    {
+      "begin_time": "2026-12-16 07:00:00",
+      "end_time": "2027-01-05 17:59:00",
+      "gacha_id": "177c7767baf54237b6d6ccb11866b39abbda8ca0",
+      "gacha_type": 301,
+      "op_gacha_type": 301
+    },
+    {
+      "begin_time": "2026-12-16 07:00:00",
+      "end_time": "2027-01-05 17:59:00",
+      "gacha_id": "1859967c3d78c13b0098f796cbc075b851fe8755",
+      "gacha_type": 400,
+      "op_gacha_type": 400
+    },
+    {
+      "begin_time": "2026-12-16 07:00:00",
+      "end_time": "2027-01-05 17:59:00",
+      "gacha_id": "c441a2e7a02ae210915c3b140c3b9054b9d14f31",
+      "gacha_type": 302,
+      "op_gacha_type": 302
     }
   ]
 }

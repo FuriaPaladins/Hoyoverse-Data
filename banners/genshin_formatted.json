@@ -4739,6 +4739,46 @@
         "time": "2026-12-15 14:59:59+01:00",
         "is_server_time": true
       }
+    },
+    {
+      "name": "Darkest Night Turns to Dawn",
+      "banner_type": 301,
+      "uprate_5": [
+        {
+          "id": 10000149,
+          "name": "Anastasya",
+          "rarity": 5,
+          "item_type": "character"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 10000148,
+          "name": "Alyosha",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 10000074,
+          "name": "Layla",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 10000043,
+          "name": "Sucrose",
+          "rarity": 4,
+          "item_type": "character"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-16 07:00:00+08:00",
+        "is_server_time": false
+      },
+      "end_time": {
+        "time": "2027-01-05 17:59:00+01:00",
+        "is_server_time": true
+      }
     }
   ],
   "302": [
@@ -11005,6 +11045,64 @@
         "time": "2026-12-15 14:59:59+01:00",
         "is_server_time": true
       }
+    },
+    {
+      "name": "Epitome Invocation",
+      "banner_type": 302,
+      "uprate_5": [
+        {
+          "id": 15517,
+          "name": "Silverdawn",
+          "rarity": 5,
+          "item_type": "weapon"
+        },
+        {
+          "id": 12517,
+          "name": "Torrents of Spring",
+          "rarity": 5,
+          "item_type": "weapon"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 15437,
+          "name": "Breezeborne Refrain",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 11405,
+          "name": "Lion's Roar",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 12405,
+          "name": "Rainslasher",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 13407,
+          "name": "Favonius Lance",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 14403,
+          "name": "Sacrificial Fragments",
+          "rarity": 4,
+          "item_type": "weapon"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-16 07:00:00+08:00",
+        "is_server_time": false
+      },
+      "end_time": {
+        "time": "2027-01-05 17:59:00+01:00",
+        "is_server_time": true
+      }
     }
   ],
   "400": [
@@ -14601,6 +14699,46 @@
       },
       "end_time": {
         "time": "2026-12-15 14:59:59+01:00",
+        "is_server_time": true
+      }
+    },
+    {
+      "name": "In the Pale Star's Service",
+      "banner_type": 400,
+      "uprate_5": [
+        {
+          "id": 10000147,
+          "name": "Danica",
+          "rarity": 5,
+          "item_type": "character"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 10000148,
+          "name": "Alyosha",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 10000074,
+          "name": "Layla",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 10000043,
+          "name": "Sucrose",
+          "rarity": 4,
+          "item_type": "character"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-16 07:00:00+08:00",
+        "is_server_time": false
+      },
+      "end_time": {
+        "time": "2027-01-05 17:59:00+01:00",
         "is_server_time": true
       }
     }
