@@ -3452,6 +3452,95 @@
       "names": [
         "Coalesced Truths"
       ]
+    },
+    {
+      "name": "Bygone Reminiscence",
+      "banner_type": 12,
+      "uprate_5": [
+        {
+          "id": 23063,
+          "name": "Rise and Sing",
+          "rarity": 5,
+          "item_type": "weapon"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 21043,
+          "name": "Concert for Two",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 21013,
+          "name": "Make the World Clamor",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 21015,
+          "name": "Resolution Shines As Pearls of Sweat",
+          "rarity": 4,
+          "item_type": "weapon"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-23 03:00:00+08:00",
+        "is_server_time": false
+      },
+      "end_time": {
+        "time": "2027-01-13 11:59:00+01:00",
+        "is_server_time": true
+      }
+    },
+    {
+      "name": "Brilliant Fixation",
+      "banner_type": 12,
+      "uprate_5": [
+        {
+          "id": 23067,
+          "name": "Shine Bright Like Her",
+          "rarity": 5,
+          "item_type": "weapon"
+        },
+        {
+          "id": 23066,
+          "name": "No Shifts on Rainy Days",
+          "rarity": 5,
+          "item_type": "weapon"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 21043,
+          "name": "Concert for Two",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 21013,
+          "name": "Make the World Clamor",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 21015,
+          "name": "Resolution Shines As Pearls of Sweat",
+          "rarity": 4,
+          "item_type": "weapon"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-23 03:00:00+08:00",
+        "is_server_time": false
+      },
+      "end_time": {
+        "time": "2027-02-01 03:59:59+01:00",
+        "is_server_time": true
+      },
+      "names": [
+        "Brilliant Fixation"
+      ]
     }
   ],
   "11": [
@@ -7140,6 +7229,96 @@
       "names": [
         "Indelible Coterie"
       ]
+    },
+    {
+      "name": "Let Sleeping Sharks Lie",
+      "banner_type": 11,
+      "uprate_5": [
+        {
+          "id": 1514,
+          "name": "Ellen",
+          "rarity": 5,
+          "item_type": "character"
+        },
+        {
+          "id": 1515,
+          "name": "Astra Yao",
+          "rarity": 5,
+          "item_type": "character"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 1215,
+          "name": "Hanya",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 1105,
+          "name": "Natasha",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 1106,
+          "name": "Pela",
+          "rarity": 4,
+          "item_type": "character"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-23 03:00:00+08:00",
+        "is_server_time": false
+      },
+      "end_time": {
+        "time": "2027-02-01 03:59:59+01:00",
+        "is_server_time": true
+      },
+      "names": [
+        "Let Sleeping Sharks Lie",
+        "The Greatest Glow"
+      ]
+    },
+    {
+      "name": "Summer Chorus",
+      "banner_type": 11,
+      "uprate_5": [
+        {
+          "id": 1512,
+          "name": "Robin • Summeretto",
+          "rarity": 5,
+          "item_type": "character"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 1215,
+          "name": "Hanya",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 1105,
+          "name": "Natasha",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 1106,
+          "name": "Pela",
+          "rarity": 4,
+          "item_type": "character"
+        }
+      ],
+      "start_time": {
+        "time": "2026-12-23 03:00:00+08:00",
+        "is_server_time": false
+      },
+      "end_time": {
+        "time": "2027-01-13 11:59:00+01:00",
+        "is_server_time": true
+      }
     }
   ],
   "21": [
