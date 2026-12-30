@@ -1761,6 +1761,74 @@
         "Burning Night Into Day",
         "Radiant Timbre"
       ]
+    },
+    {
+      "name": "Sworn to Noble Courage",
+      "banner_type": 2,
+      "uprate_5": [
+        {
+          "id": 1401,
+          "name": "Alice",
+          "rarity": 5,
+          "item_type": "character"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 1271,
+          "name": "Seth",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 1281,
+          "name": "Piper",
+          "rarity": 4,
+          "item_type": "character"
+        }
+      ],
+      "start_time": {
+        "time": "2027-01-01 12:00:00+01:00",
+        "is_server_time": true
+      },
+      "end_time": {
+        "time": "2027-01-12 14:59:59+01:00",
+        "is_server_time": true
+      }
+    },
+    {
+      "name": "Final Act's Nocturne",
+      "banner_type": 2,
+      "uprate_5": [
+        {
+          "id": 1651,
+          "name": "Kafka",
+          "rarity": 5,
+          "item_type": "character"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 1271,
+          "name": "Seth",
+          "rarity": 4,
+          "item_type": "character"
+        },
+        {
+          "id": 1281,
+          "name": "Piper",
+          "rarity": 4,
+          "item_type": "character"
+        }
+      ],
+      "start_time": {
+        "time": "2027-01-01 12:00:00+01:00",
+        "is_server_time": true
+      },
+      "end_time": {
+        "time": "2027-01-21 14:59:59+01:00",
+        "is_server_time": true
+      }
     }
   ],
   "3": [
@@ -3525,6 +3593,74 @@
         "Dragonfire Mirage",
         "Iridescent Starsong"
       ]
+    },
+    {
+      "name": "Requiem Araneae",
+      "banner_type": 3,
+      "uprate_5": [
+        {
+          "id": 14165,
+          "name": "Requiem Araneae",
+          "rarity": 5,
+          "item_type": "weapon"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 13127,
+          "name": "Peacekeeper - Specialized",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 13128,
+          "name": "Roaring Ride",
+          "rarity": 4,
+          "item_type": "weapon"
+        }
+      ],
+      "start_time": {
+        "time": "2027-01-01 12:00:00+01:00",
+        "is_server_time": true
+      },
+      "end_time": {
+        "time": "2027-01-21 14:59:59+01:00",
+        "is_server_time": true
+      }
+    },
+    {
+      "name": "Practiced Perfection",
+      "banner_type": 3,
+      "uprate_5": [
+        {
+          "id": 14140,
+          "name": "Practiced Perfection",
+          "rarity": 5,
+          "item_type": "weapon"
+        }
+      ],
+      "uprate_4": [
+        {
+          "id": 13127,
+          "name": "Peacekeeper - Specialized",
+          "rarity": 4,
+          "item_type": "weapon"
+        },
+        {
+          "id": 13128,
+          "name": "Roaring Ride",
+          "rarity": 4,
+          "item_type": "weapon"
+        }
+      ],
+      "start_time": {
+        "time": "2027-01-01 12:00:00+01:00",
+        "is_server_time": true
+      },
+      "end_time": {
+        "time": "2027-01-12 14:59:59+01:00",
+        "is_server_time": true
+      }
     }
   ],
   "12": [
